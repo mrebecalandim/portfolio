@@ -84,11 +84,11 @@ h2 .mini{font:400 1rem var(--texto);text-transform:none;vertical-align:top;lette
 
 /* contato */
 .manus{font-family:var(--mao);font-size:2rem;margin-bottom:1rem;transform:rotate(-2deg)}
-form{display:flex;flex-wrap:wrap;gap:.6rem;max-width:620px;margin-bottom:2rem}
-form input{flex:1;min-width:220px;font:inherit;padding:.9rem 1rem;border:2px solid var(--tinta);background:transparent;color:var(--tinta)}
-form button{font:700 .9rem var(--texto);background:var(--tinta);color:var(--lima);border:0;padding:0 1.6rem;cursor:pointer;min-height:48px}
-.status{flex-basis:100%;min-height:1.4em}
-.redes{list-style:none;display:flex;gap:1.6rem;flex-wrap:wrap;font-weight:700}
+.btn-email{display:inline-block;background:var(--tinta);color:var(--lima);font:400 clamp(1.8rem,5vw,3rem)/1 var(--titulo);text-transform:uppercase;text-decoration:none;padding:1rem 2rem;transform:rotate(-1.5deg);box-shadow:6px 7px 0 var(--rosa);transition:transform .15s,box-shadow .15s}
+.btn-email:hover{transform:rotate(0) translateY(-3px);box-shadow:8px 10px 0 var(--rosa)}
+.ou{margin:1.6rem 0 2rem;font-size:.95rem;overflow-wrap:anywhere}
+.ou strong{border-bottom:2px solid var(--tinta)}
+.redes{list-style:none;padding:0;display:flex;gap:1.6rem;flex-wrap:wrap;font-weight:700}
 footer{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1.6rem 4vw;background:var(--verde);color:var(--menta2);font-size:.8rem;text-align:center}
 
 /* PLAYER (playhead) */

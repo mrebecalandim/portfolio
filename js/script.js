@@ -24,7 +24,7 @@ const projetos = [
   {t:'Artbook: Civilização Ficcional (Nyxal)', cat:'Editorial', ano:'2026', pasta:'artbook', n:18, s:6, r:1, ratio:'3/2',
    d:'Projeto acadêmico de criação de uma civilização fictícia, explorando a criatividade e a construção de um universo próprio. O trabalho envolveu o desenvolvimento de conceitos, características culturais e elementos visuais para dar identidade e personalidade à civilização.',
    ferr:'Illustrator, Photoshop e Canva'},
-  {t:'Cartões postais: Invicible', cat:'Impresso', ano:'2026', pasta:'postais', n:10, s:6, r:-1, ratio:'3/2',
+  {t:'Cartões postais: Invincible', cat:'Impresso', ano:'2026', pasta:'postais', n:10, s:6, r:-1, ratio:'3/2',
    d:'Projeto acadêmico de criação de cartões-postais com artes abstratas inspiradas em músicas. O objetivo foi traduzir sensações, ritmos e emoções em composições visuais, explorando formas, cores e elementos gráficos para representar visualmente cada música.',
    ferr:'Illustrator'}
 ];
@@ -144,11 +144,4 @@ btn.addEventListener('click',()=>tocando?parar():tocar());
 ['wheel','touchstart','keydown'].forEach(ev=>addEventListener(ev,e=>{ if(tocando && e.target!==btn) parar(); },{passive:true}));
 if(reduz) btn.hidden=true;
 
-// Formulário: abre o e-mail do visitante
-$('#form').addEventListener('submit',e=>{
-  e.preventDefault(); const em=$('#em'), st=$('.status');
-  if(!em.checkValidity()){ st.textContent='Digite um e-mail válido.'; return; }
-  location.href=`mailto:mariarebecalandim@gmail.com?subject=Contato pelo portfólio&body=Meu e-mail: ${encodeURIComponent(em.value)}`;
-  st.textContent='Abrindo seu aplicativo de e-mail…';
-});
 $('#ano').textContent=new Date().getFullYear();
